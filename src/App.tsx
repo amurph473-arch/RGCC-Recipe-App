@@ -4674,7 +4674,7 @@ GLUTEN-FREE PREPARATION:
 },
 {
   id: 1080,
-  name: "Roasted Nut & Dried Fruit Snack Mix",
+  name: "Roasted Nuts & Dried Fruit Snack Mix",
   category: "Pantry",
   tags: ["Pantry", "Snack", "GF", "NUTS", "Banquet"],
 
