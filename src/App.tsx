@@ -3072,52 +3072,6 @@ Allergens: Contains tree nuts (pistachios).
 Verify individual ingredient labels for gluten-free compliance.`
 }
 ,{
-  id: 1054,
-  name: "Cherry Pepper Relish",
-  category: "Sauce",
-  tags: ["Relish", "Condiment", "Vegetarian", "Gluten Free"],
-
-  ingredients: `- 2 cups hot cherry peppers, drained and roughly chopped
-- 4 Tbsp shallots, finely minced
-- 2 Tbsp red wine vinegar
-- 2 Tbsp extra virgin olive oil
-- 2 tsp honey
-- 1/2 tsp dried oregano
-- Freshly cracked black pepper, to taste`,
-
-  instructions: `1. Prepare peppers:
-- Drain hot cherry peppers thoroughly.
-- Roughly chop into 1/4-inch pieces.
-
-2. Combine ingredients:
-- Place chopped cherry peppers and minced shallots in a mixing bowl.
-- Add red wine vinegar, extra virgin olive oil, honey, dried oregano, and freshly cracked black pepper.
-
-3. Mix:
-- Stir thoroughly until all ingredients are evenly incorporated.
-
-4. Marinate:
-- Cover and refrigerate for at least 30 minutes to allow flavors to develop.
-
-5. Finish:
-- Taste and adjust seasoning as needed.
-- Drain excess liquid before service.
-
-6. Storage:
-- Transfer to a clean, labeled container.
-- Refrigerate at 41°F or below.`,
-
-  notes: `Yield: Approximately 3 cups.
-
-Chef Notes:
-Maintain a coarse 1/4-inch dice for texture.
-
-Drain excess liquid before using on sandwiches to prevent soggy bread.
-
-Allow at least 30 minutes of refrigerated resting time before service.
-
-Verify individual ingredient labels for gluten-free compliance.`
-},{
   id: 1055,
   name: "Comeback Sauce",
   category: "Sauce",
@@ -3152,8 +3106,8 @@ Whisk thoroughly to evenly distribute the whole grain mustard.
 Excellent as a dipping sauce for fried foods, sandwiches, and chicken.
 
 Allergens: Contains egg from mayonnaise. Verify BBQ sauce and mustard labels for additional allergens.`
-}
-,{
+},
+{
   id: 1056,
   name: "Chef's Smash Burger Sauce",
   category: "Sauce",
@@ -3481,6 +3435,7 @@ Allergens: Contains dairy, fish and egg when used in the complete breading proce
 - 1 #6 can crushed tomatoes
 - 2 cans (28 oz each) Pomodoro sauce
 - 4 bay leaves
+- 1 bottle red wine
 - Kosher salt, to taste
 - Freshly ground black pepper, to taste`,
 
@@ -3507,6 +3462,7 @@ Allergens: Contains dairy, fish and egg when used in the complete breading proce
 - Add diced shallots and cook until softened, approximately 3–4 minutes.
 - Add minced garlic and cook an additional 1–2 minutes.
 - Stir frequently to prevent garlic from burning.
+- Deglaze with one bottle red wine reduce by 75 percent
 
 5. BUILD TOMATO SAUCE:
 - Add 1 #6 can diced tomatoes.
@@ -3556,6 +3512,187 @@ Remove all bay leaves before service.
 
 Allergens:
 Verify Pomodoro sauce ingredients for allergens and gluten-free compliance.`
+}
+,{
+  id: 1062,
+  name: "Cherry Pepper Relish",
+  category: "Sauce",
+  tags: ["Relish", "Condiment", "Spicy", "Vegan", "GF"],
+
+  ingredients: `- 1 (16 oz / 454 g) jar sweet cherry peppers, drained, stems removed
+- 3 Tbsp Calabrian chile paste
+- 1/4 cup distilled white vinegar
+- 1/4 cup sunflower oil
+- 1 1/2 Tbsp agave syrup
+- 1 tsp cayenne pepper
+- 1/2 tsp kosher salt`,
+
+  instructions: `1. PREPARE PEPPERS:
+- Drain sweet cherry peppers thoroughly.
+- Remove stems.
+
+2. COMBINE INGREDIENTS:
+- Place cherry peppers, Calabrian chile paste, distilled white vinegar, sunflower oil, agave syrup, cayenne pepper, and kosher salt into a blender.
+
+3. BLEND:
+- Blend on low speed until mostly smooth.
+- Maintain small pieces of pepper for texture.
+- Do not completely purée.
+
+4. FINISH:
+- Transfer relish to a clean, airtight container.
+- Label, date, and refrigerate.
+
+5. SERVICE:
+- Stir before using.
+- Keep refrigerated at 41°F or below.`,
+
+  notes: `Yield: Approximately 2 cups.
+
+Chef Notes:
+The finished relish should be mostly smooth with small pieces of pepper remaining.
+
+Sweet cherry peppers provide the base flavor, while Calabrian chile paste and cayenne contribute heat.
+
+Excellent for sandwiches, burgers, and grilled meats.
+
+Storage:
+Keep refrigerated. The cookbook specifies up to 1 month; 
+Allergens:
+Verify Calabrian chile paste and other packaged ingredients for gluten-free compliance.`
+}
+,{
+  id: 1063,
+  name: "Dark Chocolate Crème Brûlée",
+  category: "Dessert",
+  tags: ["GF", "EGG"],
+  ingredients: `Yield: Approximately 15–16 portions
+Portion Size: 5 fl oz
+
+48 fl oz heavy cream
+8 fl oz whole milk
+12 oz dark chocolate (55–65% cacao)
+12 large egg yolks
+7 oz granulated sugar
+2 tsp vanilla extract
+1/4 tsp kosher salt
+Granulated sugar for brûlée, as needed`,
+  instructions: `1. Combine heavy cream and whole milk in a saucepan. Heat to 170–180°F.
+
+2. Place chocolate in a mixing bowl. Pour one-third of the hot cream mixture over the chocolate. Allow to sit for 1 minute and whisk until smooth.
+
+3. Incorporate remaining cream mixture.
+
+4. In a separate bowl, whisk together egg yolks, sugar and salt. Avoid incorporating excessive air.
+
+5. Slowly temper the egg yolks with the warm chocolate mixture. Add vanilla extract.
+
+6. Strain through a fine chinois and skim any foam from the surface.
+
+7. Portion 5 fl oz into shallow 6 oz ramekins.
+
+8. Arrange ramekins in hotel pans. Add hot water halfway up the sides of the ramekins. Cover loosely with foil.
+
+9. Bake until edges are set and centers retain a slight jiggle. Target an internal temperature of 175–180°F.
+
+CONVENTIONAL OVEN:
+300°F for approximately 30–40 minutes.
+
+COMBI OVEN:
+275°F, 30% humidity, low fan.
+Approximately 30–40 minutes.
+
+10. Remove ramekins from water bath. Cool and refrigerate for a minimum of 4 hours, preferably overnight.
+
+11. Before service, sprinkle an even layer of granulated sugar over the custard and caramelize with a torch.
+
+CHEF'S NOTES:
+- Preferred chocolate: Valrhona Équatoriale 55%.
+- Do not overcook. Chocolate will provide additional structure as the custard cools.
+- Store covered and refrigerated at 41°F or below.
+- Shelf life: 3 days.
+- Brûlée to order.
+- Contains dairy and eggs.
+- Verify chocolate is gluten-free before labeling GF.`
+},
+{
+  id: 1064,
+  name: "Reese's Chunk Cookies",
+  category: "Dessert",
+  tags: ["Dessert", "Cookies", "Baking", "NUTS", "EGG", "Dairy", "Contains Gluten"],
+
+  ingredients: `WET INGREDIENTS:
+- 20 oz unsalted butter, softened (1 lb 4 oz)
+- 1 7/8 cups granulated sugar (13.5 oz)
+- 1 7/8 cups brown sugar (14 oz)
+- 5 whole eggs
+- 5 tsp vanilla extract
+- 2 1/2 cups creamy peanut butter (24-26 oz)
+
+DRY INGREDIENTS:
+- 6 1/4 cups all-purpose flour (31-32 oz)
+- 2 1/2 tsp baking soda
+- 2 1/2 tsp baking powder
+- 1 1/4 tsp salt
+
+MIX-INS:
+- 3 3/4 cups Reese's chunks (1 lb 6 oz to 1 lb 8 oz)
+- Additional Reese's pieces for garnish`,
+
+  instructions: `1. CREAM BUTTER AND SUGAR:
+- Place softened butter, granulated sugar, and brown sugar into a mixer fitted with the paddle attachment.
+- Cream until light and fluffy.
+
+2. ADD WET INGREDIENTS:
+- Add creamy peanut butter and mix until smooth.
+- Add eggs one at a time, mixing between additions.
+- Add vanilla extract.
+- Scrape down the sides and bottom of the mixing bowl.
+
+3. PREPARE DRY INGREDIENTS:
+- In a separate bowl, whisk together flour, baking soda, baking powder, and salt.
+
+4. MIX COOKIE DOUGH:
+- Add dry ingredients to wet ingredients in two additions.
+- Mix just until incorporated.
+- Fold in Reese's chunks until evenly distributed.
+- Do not overmix.
+
+5. PORTION:
+- Portion cookie dough into 1.5 oz portions by weight.
+- Arrange on parchment-lined sheet trays.
+- Press 3-4 additional Reese's pieces into the top of each cookie for presentation.
+- Refrigerate portions for 20-30 minutes before baking.
+
+6. BAKE:
+- Preheat oven to 350°F.
+- Bake for approximately 8-10 minutes.
+- Cookies are finished when the edges are set and the centers remain slightly soft.
+- Do not overbake.
+
+7. COOL:
+- Allow cookies to rest briefly on the sheet tray before transferring to a cooling rack.
+- Cool completely before packaging or storing.`,
+
+  notes: `Yield: Approximately 90-95 cookies at 1.5 oz each, depending on actual ingredient weights and production loss.
+
+Portion Size: 1.5 oz by weight.
+
+CHEF NOTES:
+- Reese's Pieces, chopped miniature peanut butter cups, or Reese's baking chunks may be used.
+- Press additional Reese's pieces into the tops before baking for better presentation.
+- If dough is too soft, place portioned cookies in the freezer for 10 minutes before baking.
+- For a thicker cookie, increase all-purpose flour by 1/2 cup.
+- Avoid overmixing after adding the flour.
+- Cookies should have set edges and a soft, tender center.
+- Weigh portions rather than relying on scoop size to maintain consistency.
+
+ALLERGENS:
+- Peanuts
+- Wheat / Gluten
+- Dairy
+- Eggs
+- Verify Reese's product labels for soy and additional allergens.`
 }
 ];
 
