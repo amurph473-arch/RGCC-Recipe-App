@@ -3789,6 +3789,1368 @@ CHEF'S NOTES:
 
 Verify all ingredients for gluten-free compliance.`
 },
+{
+  id: 1068,
+  name: "Hot Spiced Apple Cider",
+  category: "Beverage",
+  tags: ["GF", "Vegan", "Beverage", "Holiday"],
+
+  ingredients: `- 3 quarts unfiltered apple cider
+- 1 orange, sliced
+- 4 cinnamon sticks
+- 8 whole cloves
+- 2 whole star anise
+- 3/4 tsp whole allspice
+- 3/4 oz fresh ginger, sliced
+- 1 1/2 Tbsp fresh lemon juice
+- Scant 1/4 tsp kosher salt`,
+
+  instructions: `1. Place cinnamon sticks, whole cloves, star anise, and allspice in a dry saucepan over medium heat.
+
+2. Toast spices for 30–60 seconds, stirring frequently, until fragrant. Do not burn.
+
+3. Add apple cider, orange slices, fresh ginger, and kosher salt.
+
+4. Bring to a gentle simmer.
+
+5. Simmer for 30 minutes, allowing the spices and aromatics to infuse into the cider.
+
+6. Add fresh lemon juice and taste for balance.
+
+7. Strain through a fine-mesh chinois to remove all spices, orange slices, and ginger.
+
+8. Hold hot for service or cool rapidly, cover, label, date, and refrigerate.`,
+
+  notes: `Yield: Approximately 2.8 liters (3 quarts), before evaporation.
+
+CHEF'S NOTES:
+- Use unfiltered apple cider for the best flavor and body.
+- Toasting the whole spices enhances their flavor and aroma.
+- Maintain a gentle simmer. Do not rapidly boil.
+- Lemon juice balances the natural sweetness of the cider.
+- Strain thoroughly before transferring to a beverage dispenser.
+- Hold hot at 135°F or above for service.
+- Store refrigerated at 41°F or below.
+
+Non-alcoholic.
+Verify all ingredients for gluten-free compliance.`
+},
+{
+  id: 1069,
+  name: "Gooey Butter Cake",
+  category: "Dessert",
+  tags: ["Dessert", "Baking", "Cake", "EGG", "Dairy", "Contains Gluten"],
+
+  ingredients: `CAKE BASE:
+- 2 boxes yellow cake mix (18.25 oz each)
+- 2 whole eggs
+- 8 oz unsalted butter, melted
+
+FILLING:
+- 12 oz cream cheese, softened
+- 3 whole eggs
+- 1 1/2 tsp vanilla extract
+- 6 oz unsalted butter, melted
+- 24 oz powdered sugar`,
+
+  instructions: `1. Preheat oven to 325°F.
+
+2. Grease and line a half sheet pan with parchment paper.
+
+3. Combine yellow cake mix, eggs, and melted butter until a uniform dough forms.
+
+4. Press the dough evenly into the bottom of the prepared sheet pan.
+
+5. In a mixer fitted with the paddle attachment, cream together softened cream cheese and powdered sugar until smooth.
+
+6. Slowly incorporate eggs, vanilla extract, and melted butter. Mix until smooth and thoroughly combined.
+
+7. Pour filling over the cake base and spread evenly.
+
+8. Bake at 325°F for 30–40 minutes, until the edges are set and lightly golden. The center should remain soft but not liquid.
+
+9. Allow to cool completely before portioning.
+
+10. Cover, label, date, and refrigerate until service.`,
+
+  notes: `Yield: One half sheet pan (13 x 18 inches).
+
+CHEF'S NOTES:
+- Original recipe uses two 18.25 oz boxes of yellow cake mix, totaling 36.5 oz. Verify package weights before production.
+- Press the cake base evenly to ensure consistent thickness.
+- Cream cheese should be softened to prevent lumps in the filling.
+- Allow melted butter to cool slightly before incorporating.
+- Do not overbake. The center should retain its signature gooey texture.
+- Cool completely before cutting for clean, consistent portions.
+- Store covered and refrigerated at 41°F or below.
+
+Allergens: Contains wheat, dairy, and eggs.
+Verify cake mix packaging for additional allergens.`
+},
+{
+  id: 1070,
+  name: "Crispy Cheese-Stuffed Mushroom Filling",
+  category: "Pantry",
+  tags: ["Appetizer", "Dairy", "EGG", "Contains Gluten", "Fryer", "Batch Prep"],
+
+  ingredients: `CHEESE FILLING:
+- 60 oz low-moisture whole-milk mozzarella, shredded
+- 30 oz white American cheese, small dice
+- 10 oz cream cheese, softened
+- 2 1/2 tsp kosher salt
+- 1 1/4 tsp ground white pepper
+- 1/2 tsp garlic powder
+
+MUSHROOM PREPARATION:
+- Mushroom caps, cleaned and stems removed
+- All-purpose flour, as needed
+- Egg wash, as needed
+- Panko breadcrumbs, as needed`,
+
+  instructions: `1. PREPARE CHEESE FILLING:
+- Combine shredded mozzarella, diced white American cheese, and softened cream cheese in a mixing bowl.
+- Add kosher salt, white pepper, and garlic powder.
+- Mix until thoroughly incorporated and evenly distributed.
+- Refrigerate until cold and firm before stuffing mushrooms.
+
+2. STUFF AND BREAD:
+- Clean mushroom caps and remove stems.
+- Ensure mushroom caps are dry before stuffing.
+- Stuff caps with cold cheese mixture.
+- Bread each stuffed mushroom using standard breading procedure: flour, egg wash, and panko.
+- Ensure mushrooms are completely coated with no exposed cheese.
+- Arrange on parchment-lined sheet trays.
+
+3. INITIAL FREEZE:
+- Freeze breaded mushrooms uncovered for 20–30 minutes until firm.
+- This helps set the shape and prevents cheese leakage during par-frying.
+
+4. PAR-FRY:
+- Set fryer temperature to 325°F.
+- Place mushrooms into fryer cap-side down first.
+- Fry for 60–75 seconds total.
+- Breading should be set and lightly colored, not fully browned.
+- Work in small batches to maintain oil temperature.
+
+5. COOL:
+- Remove mushrooms from fryer and drain on a wire rack.
+- Do not drain on paper towels.
+- Transfer to walk-in and cool rapidly, uncovered and protected from contamination.
+
+6. FREEZE AND STORE:
+- Arrange cooled mushrooms in a single layer on parchment-lined sheet trays.
+- Freeze until completely solid.
+- Transfer to freezer bags or covered hotel pans, separating layers with parchment paper.
+- Label, date, and store frozen until service.`,
+
+  notes: `Yield: Approximately 100 oz cheese filling (6 lb 4 oz), plus seasonings.
+
+CHEESE RATIO:
+- 60% low-moisture mozzarella: structure and stretch.
+- 30% white American cheese: melt and creaminess.
+- 10% cream cheese: binder and blowout prevention.
+
+CHEF'S NOTES:
+- Always work with cold cheese filling when stuffing mushrooms.
+- Keep mushroom caps dry to promote breading adhesion.
+- Ensure complete breading coverage to minimize cheese blowouts.
+- Do not skip the initial 20–30 minute freeze before par-frying.
+- Par-frying is intended to set the breading, not fully cook the mushrooms.
+- Cool completely before freezing to prevent excess ice crystals.
+- Do not thaw before finish-frying.
+- Finish-fry thoroughly before service.
+
+ALLERGENS:
+Cheese filling contains dairy.
+Finished breaded mushrooms contain dairy, wheat, and eggs.`
+},
+{
+  id: 1071,
+  name: "Yellow Curry Sauce",
+  category: "Sauce",
+  tags: ["Sauce", "GF", "Curry", "Fish"],
+
+  ingredients: `- 2 large onions, diced
+- 4 medium shallots, thinly sliced
+- 4 garlic cloves, thinly sliced
+- 1/4 cup sesame oil
+- 2 1/2 tsp ground turmeric
+- 2 Tbsp curry powder
+- 2 Tbsp granulated sugar
+- 2 cans unsweetened coconut milk
+- 8 Roma tomatoes, blanched, peeled, and deseeded
+- 6 Tbsp fish sauce
+
+SACHET:
+- Fresh cilantro
+- Fresh thyme
+- 1 jalapeño, split in half`,
+
+  instructions: `1. PREPARE AROMATIC BASE:
+- Heat sesame oil in a saucepan over medium heat.
+- Add onions, shallots, and garlic.
+- Sweat until softened and translucent without developing color.
+
+2. BLOOM SPICES:
+- Add sugar, curry powder, and turmeric.
+- Stir continuously until fragrant.
+- Do not allow spices to burn.
+
+3. BUILD SAUCE:
+- Add coconut milk, prepared Roma tomatoes, and fish sauce.
+- Stir to combine and bring to a gentle simmer.
+
+4. INFUSE AND REDUCE:
+- Prepare a sachet with cilantro, thyme, and split jalapeño.
+- Add sachet to sauce.
+- Simmer gently until sauce reduces enough to coat the back of a spoon (nappe consistency).
+- Stir periodically to prevent scorching.
+
+5. PURÉE:
+- Remove sauce from heat and allow to cool slightly.
+- Remove and discard sachet.
+- Carefully transfer sauce to Vitamix and blend until completely smooth.
+
+6. FINISH:
+- Taste and adjust seasoning as needed.
+- Verify finished sauce consistency.
+
+7. STORAGE:
+- Cool rapidly.
+- Transfer to clean containers, cover, label, and date.
+- Refrigerate at 41°F or below.`,
+
+  notes: `Yield: Measure finished batch after reduction.
+
+CHEF'S NOTES:
+- Sweat aromatics without browning to maintain a vibrant yellow color.
+- Bloom curry powder and turmeric in oil to develop flavor.
+- Maintain a gentle simmer to prevent coconut milk from separating.
+- Finished sauce should be smooth and velvety with a balanced sweetness, mild heat, and savory depth.
+- Reheat gently before service.
+- Sauce is dairy-free but is NOT vegetarian or vegan due to fish sauce.
+
+ALLERGENS:
+- Fish
+- Sesame
+
+Verify curry powder, coconut milk, and fish sauce labels for gluten-free compliance.`
+},
+{
+  id: 1072,
+  name: "Eggnog French Toast Batter",
+  category: "Banquet",
+  tags: ["Breakfast", "Brunch", "Holiday", "GF", "EGG", "Dairy"],
+
+  ingredients: `- 2 1/2 gallons eggnog (10 qt)
+- 50 whole eggs
+- 3 cups granulated sugar
+- 1/2 cup vanilla extract
+- 1/4 cup ground nutmeg
+- 1/4 cup ground cinnamon
+- 1/4 cup salt
+
+OPTIONAL ADDITIONS:
+- 1 qt heavy cream
+- 1/2 cup dark rum or bourbon`,
+
+  instructions: `1. PREPARE EGG BASE:
+- Crack eggs into a large mixing container.
+- Whisk thoroughly until smooth with no visible egg white streaks.
+
+2. ADD SUGAR AND SALT:
+- Add granulated sugar and salt.
+- Whisk until fully dissolved.
+
+3. INCORPORATE DAIRY:
+- Slowly stream in eggnog while whisking continuously.
+- Add heavy cream if using.
+- Mix until evenly incorporated.
+
+4. ADD FLAVORINGS:
+- Add vanilla extract, ground nutmeg, and ground cinnamon.
+- Add dark rum or bourbon if using.
+- Whisk thoroughly to distribute spices evenly.
+
+5. STRAIN:
+- Pass batter through a fine-mesh chinois to remove egg strands and spice clumps.
+
+6. STORAGE:
+- Transfer to clean containers.
+- Cover, label, date, and refrigerate at 41°F or below until service.
+
+7. SERVICE:
+- Keep batter cold throughout service.
+- Work with smaller batches, replenishing as needed.
+- Stir every 15–20 minutes to redistribute settled spices.
+- Dip bread into batter, allowing it to absorb custard without becoming oversaturated.
+- Cook French toast thoroughly before serving.
+- Discard any remaining batter that has been used for dipping bread at the end of service.`,
+
+  notes: `Yield: Enough batter for approximately 100 slices of French toast.
+Actual yield depends on bread thickness and absorption.
+
+CHEF'S NOTES:
+- Whisk eggs thoroughly before incorporating other ingredients.
+- Straining is important for consistency in large-batch production.
+- Heavy cream provides a richer mouthfeel.
+- Do not oversaturate bread, as this can result in a soggy center.
+- Stir batter frequently during service to maintain consistent spice distribution.
+- Keep batter refrigerated at 41°F or below.
+- Contains alcohol if rum or bourbon is added.
+
+ALLERGENS:
+- Dairy
+- Eggs
+- Finished French toast contains wheat/gluten when prepared with standard bread.
+
+Batter is gluten-free when prepared with verified gluten-free ingredients.`
+},
+{
+  id: 1073,
+  name: "Hot Chocolate Panna Cotta",
+  category: "Dessert",
+  tags: ["Dessert", "Chocolate", "Panna Cotta", "GF", "Dairy", "Holiday", "Banquet"],
+
+  ingredients: `- 6 cups heavy cream
+- 3 cups whole milk
+- 1 1/2 cups granulated sugar
+- 1 1/2 tsp salt
+- 18 oz dark chocolate (55–64% cacao), chopped
+- 3/4 cup cocoa powder
+- 3 Tbsp vanilla extract
+- 7 1/2 tsp powdered gelatin
+- 9 Tbsp cold water, for blooming gelatin`,
+
+  instructions: `1. BLOOM GELATIN:
+- Sprinkle powdered gelatin evenly over cold water.
+- Allow to bloom for 5 minutes.
+
+2. HEAT DAIRY AND COCOA:
+- Combine heavy cream, whole milk, granulated sugar, salt, and cocoa powder in a heavy-bottomed saucepan.
+- Heat gently over medium-low heat, whisking until smooth and sugar is dissolved.
+- Do not allow mixture to boil.
+
+3. ADD CHOCOLATE:
+- Add chopped dark chocolate to warm dairy mixture.
+- Whisk until chocolate is completely melted and mixture is smooth and glossy.
+
+4. INCORPORATE GELATIN:
+- Remove saucepan from heat.
+- Add bloomed gelatin.
+- Whisk until gelatin is completely dissolved and evenly incorporated.
+
+5. FINISH AND STRAIN:
+- Add vanilla extract and whisk to combine.
+- Pass mixture through a fine-mesh chinois to remove any remaining lumps and ensure a silky texture.
+
+6. PORTION:
+- Portion 1.5 fl oz into individual shooter cups.
+- Refrigerate promptly.
+
+7. CHILL AND SET:
+- Refrigerate for 4–6 hours or overnight until completely set.
+- Cover once chilled.
+- Label, date, and refrigerate until service.`,
+
+  notes: `Yield: Approximately 56–60 shooters.
+Portion Size: 1.5 fl oz per shooter.
+Verify actual finished batch volume before portioning.
+
+CHEF'S NOTES:
+- Use dark chocolate between 55–64% cacao for balanced chocolate flavor.
+- Always bloom gelatin in cold water before incorporating.
+- Do not boil mixture after adding gelatin.
+- Strain thoroughly for a smooth, silky finished texture.
+- Portion while mixture is still fluid.
+- Overnight refrigeration is preferred for consistent setting.
+- Finished panna cotta should be creamy and tender, not rubbery.
+- Store refrigerated at 41°F or below.
+- Not vegetarian due to gelatin.
+
+ALLERGENS:
+- Dairy
+- Potential soy from dark chocolate
+
+Verify chocolate and cocoa powder labels for gluten-free compliance.`
+},
+{
+  id: 1074,
+  name: "Martha Stewart Holiday Eggnog",
+  category: "Beverage",
+  tags: ["Beverage", "Holiday", "Christmas", "GF", "EGG", "Dairy", "Alcohol", "Banquet"],
+
+  ingredients: `- 48 pasteurized whole eggs, separated into yolks and whites
+- 4 cups granulated sugar
+- 1 gallon whole milk
+- 4 cups bourbon
+- 1 cup cognac or brandy
+- 1 gallon heavy cream
+- Freshly grated nutmeg, for garnish`,
+
+  instructions: `1. PREPARE EGGNOG BASE:
+- Separate egg yolks from egg whites.
+- Reserve egg whites under refrigeration.
+- In a mixer fitted with the whisk attachment, beat egg yolks and granulated sugar until thick, pale, and creamy.
+
+2. ADD MILK AND ALCOHOL:
+- Gradually incorporate whole milk, bourbon, and cognac or brandy.
+- Stir until thoroughly combined.
+- Keep eggnog base refrigerated while preparing remaining components.
+
+3. WHIP HEAVY CREAM:
+- In a separate chilled mixing bowl, whip heavy cream until soft peaks form.
+- Do not overwhip.
+
+4. WHIP EGG WHITES:
+- Using a clean mixing bowl and whisk attachment, whip pasteurized egg whites until soft peaks form.
+
+5. COMBINE:
+- Gently fold whipped heavy cream into eggnog base.
+- Fold whipped egg whites into mixture.
+- Work gently to maintain the light, airy consistency.
+
+6. SERVICE:
+- Transfer eggnog to a large chilled serving bowl.
+- Sprinkle freshly grated nutmeg over the top.
+- Serve chilled.
+- Maintain cold holding at 41°F or below throughout service.`,
+
+  notes: `Yield: Approximately 100 servings.
+Actual portion size depends on finished whipped volume.
+
+CHEF'S NOTES:
+- Use pasteurized eggs suitable for whipping because this recipe is not cooked.
+- Alcohol does not make raw, unpasteurized eggs safe for consumption.
+- Keep all dairy and egg components cold throughout production.
+- Whip cream and egg whites separately to soft peaks.
+- Fold gently to preserve volume and texture.
+- Prepare the eggnog base ahead of service if necessary, but incorporate whipped cream and egg whites shortly before service for best presentation.
+- Freshly grated nutmeg provides the best aroma and flavor.
+- Keep refrigerated at 41°F or below.
+
+ALLERGENS:
+- Dairy
+- Eggs
+
+CONTAINS ALCOHOL:
+Bourbon and cognac or brandy.
+
+Verify all ingredients for gluten-free compliance.`
+},
+{
+  id: 1075,
+  name: "Brandy Apple Cream Sauce",
+  category: "Sauce",
+  tags: ["Sauce", "GF", "Dairy", "Banquet", "Apple", "Alcohol"],
+
+  ingredients: `- 3 cups shallots, finely diced (approximately 1.5 lb)
+- 8 oz unsalted butter
+- 2 cups brandy
+- 2 qt apple cider (NOT apple juice)
+- 2 qt chicken stock
+- 1 qt heavy cream
+- 3 Tbsp Dijon mustard
+- Kosher salt, to taste
+- Ground white pepper, to taste
+- 2–4 Tbsp apple cider vinegar or lemon juice
+
+OPTIONAL FINISH:
+- 2–3 oz cold unsalted butter, cubed`,
+
+  instructions: `1. REDUCE APPLE CIDER:
+- Place 2 qt apple cider in a separate saucepan.
+- Simmer until reduced by half, yielding 1 qt.
+- Reserve for sauce preparation.
+- This step concentrates apple flavor without making the finished sauce watery.
+
+2. BUILD AROMATIC BASE:
+- Melt 8 oz butter in a heavy-bottomed saucepan over medium-low heat.
+- Add finely diced shallots.
+- Sweat for 5–7 minutes until soft and translucent.
+- Do not allow shallots to develop color.
+
+3. DEGLAZE:
+- Remove saucepan from direct flame before adding brandy.
+- Add brandy and return to heat.
+- Reduce until almost dry.
+
+4. ADD STOCK AND CIDER:
+- Add reserved reduced apple cider and chicken stock.
+- Bring to a simmer.
+- Reduce liquid by approximately one-third to concentrate flavor.
+
+5. FINISH WITH CREAM:
+- Add heavy cream.
+- Simmer gently until sauce reaches nappe consistency.
+- Avoid a hard boil.
+- Whisk in Dijon mustard until fully incorporated.
+
+6. BALANCE SEASONING:
+- Season with kosher salt and ground white pepper.
+- Add apple cider vinegar or lemon juice a little at a time.
+- Taste between additions.
+- Finished sauce should be savory, balanced, and lightly acidic, not overly sweet.
+
+7. MOUNT WITH BUTTER (OPTIONAL):
+- Remove sauce from direct heat.
+- Gradually whisk in 2–3 oz cold cubed butter.
+- Whisk until fully emulsified and glossy.
+- Do not boil after mounting with butter.
+
+8. SERVICE:
+- Maintain gentle hot holding at 135°F or above.
+- Portion approximately 1–1 1/8 fl oz per plate for 100 portions.
+- Sauce should lightly coat the protein without drowning the plate.
+
+9. STORAGE:
+- If preparing ahead, cool rapidly before mounting with finishing butter.
+- Transfer to clean containers, cover, label, and date.
+- Refrigerate at 41°F or below.
+- Reheat thoroughly and mount with cold butter before service.`,
+
+  notes: `Estimated Yield: 3–3.5 qt.
+Target Servings: 100 portions at approximately 1–1 1/8 fl oz each.
+
+CHEF'S NOTES:
+- Always reduce apple cider separately before building the sauce.
+- Use apple cider, not apple juice.
+- Sweat shallots without developing color.
+- Dijon should provide subtle background flavor without dominating the sauce.
+- Acidity is essential to balance the natural sweetness of the reduced cider.
+- Finished sauce should coat the back of a spoon.
+- Mount with cold butter immediately before service for best texture and appearance.
+- Do not assume all alcohol evaporates during reduction.
+- Excellent accompaniment to pork chops, pork tenderloin, roasted chicken, and turkey.
+
+ALLERGENS:
+- Dairy
+- Mustard
+
+Verify chicken stock and Dijon mustard labels for gluten-free compliance.`
+},
+{
+  id: 1076,
+  name: "Butterscotch Crème",
+  category: "Dessert",
+  tags: ["Dessert", "GF", "Dairy", "Alcohol", "Butterscotch"],
+
+  ingredients: `- 3 cups heavy cream
+- 2/3 cup brown sugar
+- 1/2 cup single malt Scotch whisky
+- Pinch of sea salt
+- 2 Tbsp cornstarch
+- Cold water, as needed for slurry
+
+GARNISH:
+- Fresh berries or chocolate shavings`,
+
+  instructions: `1. BUILD CREAM BASE:
+- Combine heavy cream, brown sugar, Scotch whisky, and sea salt in a heavy-bottomed saucepan.
+- Heat over medium heat, stirring until brown sugar is completely dissolved.
+- Reduce heat and bring to a gentle simmer.
+
+2. PREPARE SLURRY:
+- Combine cornstarch with a small amount of cold water.
+- Whisk until completely smooth and free of lumps.
+
+3. THICKEN:
+- Gradually whisk cornstarch slurry into hot cream mixture.
+- Bring back to a gentle simmer while stirring continuously.
+- Cook until mixture is very thick and smooth and cornstarch is fully activated.
+- Avoid scorching the bottom of the saucepan.
+
+4. COOL AND SET:
+- Remove from heat.
+- Transfer to a shallow pan.
+- Cool rapidly under refrigeration.
+- Cover with plastic wrap directly against the surface to prevent a skin from forming.
+- Refrigerate for at least 4 hours or until completely chilled and set.
+
+5. SERVICE:
+- Portion chilled butterscotch crème into desired serving dishes.
+- Garnish with fresh berries or chocolate shavings.
+- Serve chilled.`,
+
+  notes: `Estimated Yield: Approximately 3 1/2–4 cups.
+Verify finished yield after cooking.
+
+CHEF'S NOTES:
+- Use a heavy-bottomed saucepan to prevent scorching.
+- Maintain a gentle simmer throughout cooking.
+- Always dissolve cornstarch in cold water before adding to hot cream.
+- Finished crème will continue to thicken as it cools.
+- Overnight refrigeration is acceptable.
+- Store covered, labeled, and dated at 41°F or below.
+- This recipe is egg-free.
+- Do not assume all alcohol evaporates during cooking.
+
+ALLERGENS:
+- Dairy
+- Potential soy from chocolate garnish
+
+CONTAINS ALCOHOL:
+Single malt Scotch whisky.
+
+Verify all ingredients and garnishes for gluten-free compliance.`
+},
+{
+  id: 1077,
+  name: "Cookies & Cream Peppermint Bark",
+  category: "Dessert",
+  tags: ["Dessert", "Chocolate", "GF", "Dairy", "Holiday", "Christmas", "Banquet"],
+
+  ingredients: `- 3 lb dark chocolate
+- 4 lb white chocolate
+- 1 Tbsp peppermint extract
+- 18 gluten-free Oreo cookies, crushed
+- 20–24 candy canes or 12 oz crushed peppermint candy
+
+OPTIONAL:
+- 2–3 Tbsp neutral oil, if chocolate is too thick`,
+
+  instructions: `1. PREPARE SHEET TRAY:
+- Line one full sheet tray (18 x 26 inches) with parchment paper or food-safe acetate.
+- Crush gluten-free Oreos into small pieces.
+- Crush candy canes and reserve for topping.
+
+2. PREPARE DARK CHOCOLATE BASE:
+- Melt dark chocolate gently until completely smooth.
+- Pour onto prepared sheet tray.
+- Spread into a thin, even layer.
+- Refrigerate for 8–10 minutes or until just barely set.
+- Dark chocolate should remain slightly tacky, not completely cold or hardened.
+
+3. PREPARE WHITE CHOCOLATE LAYER:
+- Melt white chocolate gently until completely smooth.
+- Stir in peppermint extract.
+- Fold in crushed gluten-free Oreos.
+- If necessary, incorporate a small amount of neutral oil to improve spreading consistency.
+
+4. ASSEMBLE:
+- Pour white chocolate mixture evenly over dark chocolate base.
+- Spread quickly into an even layer.
+- Gently tap sheet tray against counter to release trapped air bubbles.
+- Sprinkle crushed peppermint candy evenly over white chocolate while still warm.
+
+5. CHILL:
+- Refrigerate for approximately 10 minutes.
+- Do not over-chill, as excessive chilling can cause cracking and layer separation.
+
+6. CUT AND PORTION:
+- Transfer sheet tray to freezer for 5 minutes immediately before cutting.
+- Remove from freezer and cut into desired portions while chocolate is firm but not brittle.
+- Complete cutting within 10–15 minutes of final chilling.
+
+7. STORAGE:
+- Transfer portions to airtight containers.
+- Separate layers with parchment paper.
+- Label and date.
+- Store in a cool, dry environment away from heat and moisture.`,
+
+  notes: `Yield: One full sheet tray (18 x 26 inches).
+Estimated Portions: 120–150 pieces, depending on cut size.
+
+CHEF'S NOTES:
+- The dark chocolate base must remain slightly tacky when applying the white chocolate layer.
+- If the dark chocolate becomes completely cold and hard, the layers may separate during cutting.
+- Do not overheat white chocolate.
+- Use oil-based peppermint flavoring when possible to minimize the risk of chocolate seizing.
+- Neutral oil is optional; excessive oil can soften the finished bark.
+- Distribute Oreo pieces evenly throughout the white chocolate layer.
+- Apply crushed peppermint before white chocolate begins to set.
+- Do not exceed the recommended 5-minute freezer period before cutting.
+- Avoid condensation during storage.
+- For best room-temperature stability and snap, properly temper both chocolates.
+
+ALLERGENS:
+- Dairy
+- Soy, depending on chocolate and cookie ingredients
+
+GLUTEN-FREE PREPARATION:
+- Use certified gluten-free Oreo cookies.
+- Verify dark chocolate, white chocolate, peppermint candy, and flavoring labels for gluten-free compliance.
+- Prevent cross-contact with gluten-containing ingredients during production.`
+},
+{
+  id: 1078,
+  name: "Gluten-Free Cranberry-Orange Almond Cake",
+  category: "Dessert",
+  tags: ["Dessert", "GF", "NUTS", "EGG", "Dairy", "Baking", "Holiday", "Christmas"],
+
+  ingredients: `ALMOND CAKE:
+- 12 oz almond flour, finely ground
+- 4 oz Bob's Red Mill Gluten-Free 1-to-1 Baking Flour
+- 10 oz unsalted butter, softened
+- 10 oz granulated sugar
+- 5 large whole eggs
+- 4 oz sour cream
+- 2 fl oz fresh orange juice
+- 2 Tbsp orange zest
+- 2 tsp vanilla extract
+- 1/2 tsp almond extract
+- 2 tsp gluten-free baking powder
+- 1/2 tsp kosher salt
+- 8 oz fresh or frozen cranberries
+- 1 oz granulated sugar, for cranberries
+
+CRANBERRY-ORANGE COMPOTE:
+- 1 lb fresh cranberries
+- 6 oz granulated sugar
+- 8 fl oz fresh orange juice
+- 1 Tbsp orange zest
+- 1 cinnamon stick
+- 4 fl oz water
+- 1 fl oz Grand Marnier (optional)`,
+
+  instructions: `ALMOND CAKE:
+
+1. PREPARE PANS:
+- Preheat oven to 325°F.
+- Grease twelve 4-inch individual cake molds or similar baking vessels.
+- Line bottoms with parchment paper.
+
+2. CREAM BUTTER AND SUGAR:
+- Using a mixer fitted with the paddle attachment, cream softened butter and 10 oz granulated sugar.
+- Mix for approximately 4–5 minutes until light and fluffy.
+
+3. ADD EGGS:
+- Incorporate eggs one at a time.
+- Scrape down bowl between additions.
+- Ensure each egg is fully incorporated before adding the next.
+
+4. ADD FLAVORINGS:
+- Add orange zest, vanilla extract, and almond extract.
+- Mix until evenly incorporated.
+
+5. COMBINE DRY INGREDIENTS:
+- In a separate bowl, whisk together almond flour, gluten-free baking flour, baking powder, and kosher salt.
+
+6. FINISH BATTER:
+- Alternate adding dry ingredients with sour cream and orange juice.
+- Mix just until incorporated.
+- Scrape bowl as needed to ensure even distribution.
+
+7. PREPARE CRANBERRIES:
+- Toss cranberries with remaining 1 oz granulated sugar.
+- Gently fold approximately two-thirds of cranberries into batter.
+- Reserve remaining cranberries for topping.
+
+8. PORTION:
+- Divide batter evenly among prepared molds.
+- Fill molds approximately two-thirds full.
+- Scatter remaining cranberries evenly over tops.
+
+9. BAKE:
+- Bake at 325°F for 25–35 minutes, depending on mold depth.
+- Finished cakes should be golden and register approximately 200–205°F internally.
+
+10. COOL:
+- Allow cakes to rest in molds for 10 minutes before unmolding.
+- Transfer to wire racks to finish cooling.
+
+
+CRANBERRY-ORANGE COMPOTE:
+
+1. COMBINE INGREDIENTS:
+- Combine cranberries, granulated sugar, orange juice, orange zest, cinnamon stick, and water in a saucepan.
+
+2. SIMMER:
+- Bring mixture to a gentle simmer.
+- Cook for 10–15 minutes until cranberries begin to burst and liquid thickens.
+- Stir periodically to prevent scorching.
+- Retain some whole cranberries for texture.
+
+3. FINISH:
+- Remove and discard cinnamon stick.
+- Stir in Grand Marnier, if using.
+- Taste and verify balance.
+- Compote should remain slightly tart to complement the richness of the almond cake.
+
+4. COOL AND STORE:
+- Cool rapidly.
+- Transfer to a clean container.
+- Cover, label, and date.
+- Refrigerate at 41°F or below until service.
+
+
+SERVICE:
+- Serve individual almond cakes with cranberry-orange compote.`,
+
+  notes: `CAKE YIELD:
+12 individual 4-inch almond cakes.
+
+COMPOTE YIELD:
+Approximately 1 qt. Verify actual yield after cooking.
+
+BAKING PARAMETERS:
+- Temperature: 325°F
+- Time: 25–35 minutes
+- Internal temperature: 200–205°F
+
+CHEF'S NOTES:
+- Use finely ground almond flour for a consistent, tender crumb.
+- Use Bob's Red Mill Gluten-Free 1-to-1 Baking Flour, not the Gluten-Free All-Purpose Baking Flour.
+- Butter and eggs should be at room temperature for proper emulsification.
+- If using frozen cranberries, incorporate directly from frozen to minimize bleeding into batter.
+- Do not overmix finished batter.
+- Allow cakes to rest before unmolding to prevent breakage.
+- Compote will continue to thicken as it cools.
+- Keep compote slightly tart to balance the richness of the almond cake.
+- Grand Marnier is optional and adds alcohol to the finished compote.
+
+ALLERGENS:
+- Tree nuts (almonds)
+- Dairy
+- Eggs
+
+GLUTEN-FREE PREPARATION:
+- Verify all packaged ingredients for gluten-free compliance.
+- Use clean mixing bowls, utensils, baking molds, and work surfaces.
+- Prevent cross-contact with gluten-containing flour during production and storage.`
+},
+{
+  id: 1079,
+  name: "Horseradish Cream (Parsley)",
+  category: "Sauce",
+  tags: ["Sauce", "Cold", "GF", "NUT-FREE", "EGG", "Dairy", "Pantry", "Expo", "Steak Accompaniment"],
+
+  ingredients: `- 2 cups sour cream
+- 2 cups mayonnaise
+- 1/2 cup prepared horseradish, drained
+- 1/4 cup lemon juice
+- 1 1/2 tsp kosher salt
+- 1/4 tsp ground black pepper
+- 2 tsp Worcestershire sauce
+- 1/2 tsp Tabasco, or to taste
+- 1/4–1/3 cup fresh parsley, finely chopped
+
+OPTIONAL:
+- Fresh lemon zest, to taste`,
+
+  instructions: `1. PREPARE BASE:
+- Combine sour cream, mayonnaise, and lemon juice in a mixing bowl.
+- Whisk until completely smooth.
+
+2. SEASON:
+- Add prepared horseradish, kosher salt, black pepper, Worcestershire sauce, and Tabasco.
+- Whisk until thoroughly incorporated.
+
+3. FINISH:
+- Fold in finely chopped fresh parsley.
+- Add lemon zest if using.
+- Taste and adjust seasoning and horseradish intensity as needed.
+
+4. REST:
+- Cover and refrigerate for a minimum of 30 minutes before service.
+- Taste again after resting and adjust seasoning if necessary.
+
+5. STORAGE AND SERVICE:
+- Transfer to a clean container.
+- Cover, label, and date.
+- Refrigerate at 41°F or below.
+- Stir before transferring to service containers.`,
+
+  notes: `Estimated Yield: Approximately 5 cups (1 1/4 qt).
+Station: Pantry / Expo.
+
+CHEF'S NOTES:
+- Use prepared horseradish, not prepared creamy horseradish sauce.
+- Drain excess liquid from horseradish before incorporating to maintain consistency.
+- Horseradish intensity may vary by brand.
+- Finished sauce should be creamy, tangy, herbaceous, and have a noticeable horseradish bite.
+- Finely chop parsley to maintain a smooth, consistent texture.
+- Allow flavors to develop for at least 30 minutes before service.
+- Serve cold alongside prime rib, beef tenderloin, grilled steaks, or roast beef.
+
+ALLERGENS:
+- Dairy
+- Eggs
+- Fish (anchovies in traditional Worcestershire sauce)
+
+GLUTEN-FREE PREPARATION:
+- Verify Worcestershire sauce, mayonnaise, and prepared horseradish labels for gluten-free compliance.
+- Prevent cross-contact with gluten and nuts during preparation.`
+},
+{
+  id: 1080,
+  name: "Roasted Nut & Dried Fruit Snack Mix",
+  category: "Pantry",
+  tags: ["Pantry", "Snack", "GF", "NUTS", "Banquet"],
+
+  ingredients: `- 1 cup cashews
+- 1 cup walnuts, broken into large pieces
+- 3/4 cup pistachios, shelled
+- 1/2 cup sunflower seeds, shelled
+- 2–2 1/2 cups assorted dried fruit
+- 1 1/2 Tbsp neutral oil or melted butter
+- 1–1 1/2 tsp kosher salt`,
+
+  instructions: `1. PREPARE OVEN:
+- Preheat oven to 325°F.
+- Line a sheet tray with parchment paper.
+
+2. SEASON NUTS AND SEEDS:
+- Combine cashews, walnuts, pistachios, and sunflower seeds in a mixing bowl.
+- Add neutral oil or melted butter and kosher salt.
+- Toss until evenly coated.
+
+3. ROAST:
+- Spread nut and seed mixture evenly across prepared sheet tray in a single layer.
+- Roast at 325°F for 8–12 minutes.
+- Stir approximately 5–6 minutes into roasting.
+- Remove when fragrant and lightly toasted.
+- Watch pistachios and sunflower seeds closely, as they can brown quickly.
+
+4. COOL:
+- Allow roasted nuts and seeds to cool completely on sheet tray.
+
+5. FINISH MIX:
+- Combine cooled nuts and seeds with assorted dried fruit.
+- Toss gently until evenly distributed.
+- Taste and adjust salt if necessary.
+
+6. PORTION:
+- Divide mixture evenly among 10 snack cups.
+
+7. STORAGE:
+- Store in an airtight container in a cool, dry location.
+- Label and date.
+- Protect from moisture to maintain crispness.`,
+
+  notes: `Yield: Approximately 10 snack cups.
+Estimated Batch Volume: 5 1/4–5 3/4 cups.
+Portion Size: Approximately 4–4 1/2 fl oz by volume.
+
+CHEF'S NOTES:
+- Use raw, unsalted nuts and seeds for consistent seasoning.
+- Do not roast dried fruit with nuts and seeds.
+- Allow roasted ingredients to cool completely before adding dried fruit.
+- Roast until fragrant rather than waiting for heavy browning.
+- Dried fruit selection may vary based on availability.
+- Use neutral oil for a dairy-free and vegan preparation.
+- Melted butter provides a richer flavor but introduces dairy.
+
+ALLERGENS:
+- Tree nuts (cashews, walnuts, pistachios)
+- Dairy, if using butter
+- Potential sulfites from dried fruit
+
+Verify packaged ingredients for gluten-free compliance and additional allergens.`
+},
+{
+  id: 1081,
+  name: "Honey & Rosemary Roasted Mixed Nuts",
+  category: "Pantry",
+  tags: ["Pantry", "Snack", "GF", "NUTS", "Dairy", "Banquet"],
+
+  ingredients: `- 1 lb 3 oz raw cashews
+- 14.4 oz raw almonds
+- 12 oz raw walnuts
+- 12 oz raw pistachios, shelled
+- 1/4 cup + 2 1/2 tsp honey
+- 1.8 oz unsalted butter, melted
+- 2 Tbsp + 1 tsp brown sugar
+- 1 Tbsp fresh rosemary, finely minced
+- 2 tsp kosher salt
+- 1/2 tsp smoked paprika
+- 1/4 tsp cayenne pepper
+- 1/4 tsp ground black pepper
+
+OPTIONAL FINISH:
+- Flaky sea salt, to taste`,
+
+  instructions: `1. PREPARE OVEN:
+- Preheat convection or combi oven to 300°F.
+- Set fan speed to low.
+- Set humidity to 0%.
+- Line two full sheet trays with parchment paper.
+
+2. COMBINE NUTS:
+- Combine raw cashews, almonds, walnuts, and pistachios in a large mixing bowl.
+
+3. PREPARE GLAZE:
+- Combine honey, melted butter, brown sugar, minced rosemary, kosher salt, smoked paprika, cayenne, and black pepper in a small saucepan.
+- Warm gently, stirring until ingredients are evenly incorporated.
+
+4. COAT NUTS:
+- Pour warm honey-rosemary mixture over mixed nuts.
+- Toss thoroughly until all nuts are evenly coated.
+- Divide between prepared sheet trays.
+- Spread into an even single layer.
+
+5. ROAST:
+- Roast at 300°F for 20–30 minutes.
+- Stir every 8–10 minutes to promote even roasting.
+- Remove when nuts are golden and fragrant.
+- Monitor closely toward the end of cooking to prevent burning.
+
+6. COOL:
+- Allow nuts to cool completely on sheet trays.
+- Break apart any large clusters once cooled.
+- Taste and adjust seasoning with flaky sea salt if desired.
+
+7. PORTION:
+- Portion into 5 oz servings by weight.
+- Target 12 individual snack cups.
+
+8. STORAGE:
+- Transfer completely cooled nuts to airtight containers.
+- Label and date.
+- Store at room temperature in a cool, dry location.
+- Protect from moisture to maintain crispness.`,
+
+  notes: `Target Yield: 3.75 lb finished product.
+Target Portions: 12 servings at 5 oz each.
+Verify finished batch weight before portioning.
+
+COMBI OVEN SETTINGS:
+- Mode: Dry heat / convection
+- Temperature: 300°F
+- Fan speed: Low
+- Humidity: 0%
+- Cooking time: 20–30 minutes
+
+CHEF'S NOTES:
+- Use raw, unsalted nuts for consistent seasoning.
+- Finely mince rosemary to ensure even distribution.
+- Warm glaze gently without caramelizing the sugar.
+- Avoid overcrowding sheet trays.
+- Honey and brown sugar can burn quickly toward the end of roasting.
+- Nuts will become crispier as they cool.
+- Do not package while warm, as trapped moisture will soften the nuts.
+- Finished nuts should have a balanced sweet, savory, herbaceous flavor with subtle heat.
+
+ALLERGENS:
+- Tree nuts (cashews, almonds, walnuts, pistachios)
+- Dairy
+
+Verify packaged ingredients for gluten-free compliance.`
+},
+{
+  id: 1082,
+  name: "Potato Pavé",
+  category: "Pantry",
+  tags: ["Starch", "Potato", "GF", "Dairy", "Vegetarian", "Banquet", "Saute"],
+
+  ingredients: `- 10 lb russet potatoes
+- 2 1/2 lb unsalted butter, melted
+- 2 1/2 Tbsp kosher salt
+- 1 1/2 tsp ground white pepper`,
+
+  instructions: `1. PREPARE PAN:
+- Line a 2-inch hotel pan with parchment paper.
+- Leave a generous parchment overhang on the sides for easy removal.
+- Lightly brush parchment with melted butter.
+
+2. PREPARE POTATOES:
+- Peel russet potatoes.
+- Using a mandoline, slice potatoes to 1/16-inch thickness.
+- Keep slices stacked neatly.
+- DO NOT rinse sliced potatoes. Natural potato starch is essential for binding the layers.
+
+3. SEASON AND LAYER:
+- Reserve approximately 1/2 cup melted butter for finishing.
+- Gently toss sliced potatoes with remaining melted butter, kosher salt, and white pepper.
+- Arrange potato slices tightly in prepared hotel pan, overlapping slightly.
+- Press gently every few layers to eliminate air pockets.
+- Keep layers straight and even throughout assembly.
+- Brush top layer with reserved melted butter.
+
+4. BAKE:
+- Cover tightly with parchment paper and aluminum foil.
+- Bake at 325°F for 90–105 minutes.
+- Test doneness by inserting a knife through the center.
+- Knife should slide through all layers without resistance.
+- Potatoes should be completely tender without browning.
+
+5. PRESS:
+- While potatoes are still hot, place parchment paper directly over surface.
+- Place another hotel pan directly on top.
+- Add 10–15 lb of evenly distributed weight.
+- Allow to rest at room temperature for no more than 30 minutes.
+- Transfer to walk-in and cool rapidly while maintaining pressure.
+- Refrigerate overnight, minimum 8 hours.
+
+6. CUT AND PORTION:
+- Remove weights and top hotel pan.
+- Carefully lift chilled potato pave from pan using parchment overhang.
+- Trim uneven edges.
+- Cut into uniform rectangular portions approximately 2 x 1 1/2 x 1 1/2 inches.
+- Target 28 portions.
+- Keep refrigerated until final roasting.
+
+7. FINAL ROAST:
+- Preheat convection oven to 425°F.
+- Arrange portions on a parchment-lined sheet tray.
+- Brush lightly with melted butter.
+- Roast for 15–20 minutes, flipping once halfway through cooking.
+- Finished portions should be golden brown and crispy on the exterior, tender and hot throughout.
+
+8. SERVICE:
+- Serve immediately after final roasting for best texture.
+- Avoid covering finished portions, as trapped steam will soften crispy surfaces.`,
+
+  notes: `TARGET YIELD:
+- 28 portions
+- 24 guests plus 4 buffer portions
+- Portion dimensions: Approximately 2 x 1 1/2 x 1 1/2 inches
+
+INITIAL BAKE:
+- Temperature: 325°F
+- Time: 90–105 minutes
+- Covered
+
+PRESSING:
+- Weight: 10–15 lb
+- Refrigeration: Minimum 8 hours, preferably overnight
+
+FINAL ROAST:
+- Temperature: 425°F convection
+- Time: 15–20 minutes
+- Flip once
+
+RECIPE COST:
+- Total batch cost: $9.76
+- Cost per portion at 28 portions: $0.35
+- Effective cost per guest at 24 guests: $0.41
+
+CHEF'S NOTES:
+- Russet potatoes provide the starch necessary for proper lamination.
+- Never rinse potatoes after slicing.
+- Consistent 1/16-inch slices are critical.
+- Keep layers straight and tightly packed.
+- Potatoes must be completely tender before pressing.
+- Overnight pressing is essential for clean cuts and structural integrity.
+- Always portion while thoroughly chilled.
+- Final roasting develops the crispy exterior.
+- Cool cooked potatoes from 135°F to 70°F within 2 hours and to 41°F or below within 6 hours total.
+- Store covered, labeled, and dated at 41°F or below.
+
+ALLERGENS:
+- Dairy
+
+Gluten-free when prepared without cross-contact.`
+},
+{
+  id: 1083,
+  name: "Roasted Grapes",
+  category: "Pantry",
+  tags: ["Pantry", "GF", "Vegan", "Vegetarian", "Dairy-Free", "NUT-FREE", "Garnish", "Fruit"],
+
+  ingredients: `- 1 lb seedless grapes, red or black preferred
+- 1 Tbsp olive oil
+- 1/2 tsp kosher salt
+- 1 tsp fresh thyme leaves or 1/2 tsp dried thyme
+
+OPTIONAL ADDITIONS:
+- 1–2 tsp balsamic vinegar or sherry vinegar
+- 1–2 tsp honey or maple syrup`,
+
+  instructions: `1. PREPARE OVEN:
+- Preheat oven to 400°F.
+- Line a sheet tray or small roasting pan with parchment paper.
+
+2. PREPARE GRAPES:
+- Rinse grapes thoroughly and dry completely.
+- Remove grapes from stems or leave in small clusters, depending on intended presentation.
+- Arrange grapes on prepared sheet tray.
+
+3. SEASON:
+- Drizzle grapes with olive oil.
+- Season with kosher salt and thyme.
+- Toss gently until evenly coated.
+- Add optional vinegar, honey, or maple syrup before roasting, if desired.
+- Spread grapes into a single layer.
+
+4. ROAST:
+- Roast at 400°F for 15–20 minutes.
+- Gently shake pan halfway through cooking.
+- Grapes should be slightly blistered, beginning to collapse, and releasing their natural juices.
+- Avoid overcooking to the point where grapes lose their shape completely.
+
+5. FINISH:
+- Remove from oven.
+- If not added before roasting, finish with optional vinegar, honey, or maple syrup.
+- Taste and adjust seasoning as needed.
+- Reserve any accumulated roasting juices.
+
+6. STORAGE:
+- If not serving immediately, cool rapidly.
+- Transfer grapes and accumulated juices to a clean container.
+- Cover, label, and date.
+- Refrigerate at 41°F or below.`,
+
+  notes: `Yield: Approximately 2–3 cups roasted grapes, depending on grape size and moisture loss.
+
+OVEN SETTINGS:
+- Temperature: 400°F
+- Cooking time: 15–20 minutes
+
+CHEF'S NOTES:
+- Red or black seedless grapes provide the best color and presentation.
+- Dry grapes thoroughly before seasoning to promote roasting rather than steaming.
+- Balsamic vinegar provides a deeper, sweeter finish.
+- Sherry vinegar provides a brighter, more acidic finish.
+- Honey or maple syrup may be used for additional sweetness.
+- Reserve roasting juices for additional flavor during service.
+- Excellent for crostini, cheese boards, salads, roasted meats, and composed appetizers.
+- Serve warm, chilled, or at room temperature as appropriate.
+- Omit honey or substitute maple syrup for vegan preparation.
+
+ALLERGENS:
+- No major allergens in the base recipe.
+- Potential sulfites from optional vinegar.
+
+Verify packaged ingredients for gluten-free compliance.`
+},
+{
+  id: 1084,
+  name: "Spicy Candied Pecans",
+  category: "Pantry",
+  tags: ["Pantry", "GF", "NUTS", "EGG", "Dairy-Free", "Salad", "Garnish", "Snack"],
+
+  ingredients: `- 5 lb pecans
+- 10 egg whites
+- 5 cups granulated sugar
+- 3 Tbsp + 1 tsp salt
+- 1/4 cup + 1 Tbsp ground cinnamon
+- 3 Tbsp + 1 tsp ground ginger
+- 3 Tbsp + 1 tsp ground cardamom
+- 2 Tbsp + 1 1/2 tsp ground allspice
+- 1 Tbsp + 2 tsp ground coriander
+- 1 tsp cayenne pepper`,
+
+  instructions: `1. PREPARE OVEN:
+- Preheat oven to 325°F.
+- Line full sheet trays with parchment paper.
+
+2. PREPARE SPICE MIXTURE:
+- Combine granulated sugar, salt, cinnamon, ginger, cardamom, allspice, coriander, and cayenne pepper in a mixing bowl.
+- Mix thoroughly to ensure even spice distribution.
+
+3. COAT PECANS:
+- Place pecans in a large mixing bowl.
+- Add egg whites and toss until pecans are evenly coated.
+- Add sugar and spice mixture.
+- Toss thoroughly until all pecans are evenly coated.
+
+4. PREPARE SHEET TRAYS:
+- Divide coated pecans among prepared sheet trays.
+- Spread into an even single layer.
+- Avoid overcrowding trays.
+
+5. BAKE:
+- Bake at 325°F.
+- Check pecans after 7 minutes.
+- Stir gently to promote even cooking.
+- Continue baking, checking frequently, until coating is set and pecans are fragrant and lightly toasted.
+- Avoid burning sugar coating.
+
+6. COOL:
+- Remove from oven and allow pecans to cool completely on sheet trays.
+- Break apart any large clusters once cooled.
+- Pecans will become crispier as they cool.
+
+7. STORAGE:
+- Transfer completely cooled pecans to airtight containers.
+- Label and date.
+- Store in a cool, dry location at room temperature.
+- Protect from moisture to maintain crispness.`,
+
+  notes: `Estimated Yield: Approximately 7–8 lb finished candied pecans.
+Verify finished batch weight after baking and cooling.
+
+OVEN SETTINGS:
+- Temperature: 325°F
+- Initial check: 7 minutes
+- Continue baking until sugar coating is set and dry.
+
+CHEF'S NOTES:
+- Use raw, unsalted pecans for consistent seasoning.
+- Egg whites should coat the pecans evenly; whipping to peaks is not necessary.
+- Thoroughly combine sugar and spices before adding to pecans.
+- Avoid overcrowding sheet trays to ensure even cooking.
+- Monitor closely because the high sugar content can cause rapid browning.
+- Allow pecans to cool completely before packaging.
+- Excellent for salads, cheese boards, dessert garnishes, and snack mixes.
+
+ALLERGENS:
+- Tree nuts (pecans)
+- Eggs
+
+Verify packaged spices for gluten-free compliance.
+Prevent cross-contact with other ingredients during production.`
+},
+{
+  id: 1085,
+  name: "Tomato Bacon Jam",
+  category: "Pantry",
+  tags: ["Pantry", "GF", "Dairy-Free", "Pork", "Condiment", "Sandwich", "Alcohol"],
+
+  ingredients: `- 8 oz bacon, diced
+- 1/2 cup yellow onion, minced
+- 1 Tbsp garlic, minced
+- 2 Tbsp bourbon (Jim Beam)
+- 2 Tbsp brown sugar
+- 1/4 cup apricot preserves
+- 2 Tbsp balsamic vinegar
+- 1 lb diced tomatoes
+- 1 1/2 tsp tomato paste
+- 1 1/2 tsp apple cider vinegar`,
+
+  instructions: `1. RENDER BACON:
+- Place diced bacon in a heavy-bottomed saucepan over medium heat.
+- Render until bacon begins to brown.
+- Drain excess bacon fat if necessary, leaving enough to cook aromatics.
+
+2. ADD AROMATICS:
+- Add minced yellow onion.
+- Sweat until translucent.
+- Add minced garlic and cook until fragrant.
+
+3. DEGLAZE:
+- Remove saucepan from direct flame before adding bourbon.
+- Add Jim Beam bourbon and return to heat.
+- Scrape bottom of pan to incorporate any fond.
+- Allow bourbon to reduce.
+
+4. ADD TOMATOES:
+- Add diced tomatoes and tomato paste.
+- Stir until thoroughly incorporated.
+- Simmer until excess tomato liquid has reduced.
+
+5. FINISH JAM:
+- Add brown sugar, apricot preserves, balsamic vinegar, and apple cider vinegar.
+- Stir thoroughly.
+- Simmer gently for approximately 10 minutes, stirring periodically.
+- Cook until mixture reaches a thick, spreadable jam consistency.
+
+6. COOL AND STORE:
+- Remove from heat and cool rapidly.
+- Transfer to a clean container.
+- Cover, label, and date.
+- Refrigerate at 41°F or below.`,
+
+  notes: `Yield: Approximately 2 cups (1 pint).
+
+CHEF'S NOTES:
+- Render bacon without allowing it to become excessively crispy.
+- Drain excess bacon fat to prevent a greasy finished jam.
+- Reduce tomato liquid before adding sugar and preserves.
+- Stir frequently during final reduction to prevent scorching.
+- Finished jam should have a balanced sweet, savory, smoky, and acidic flavor.
+- Jam will thicken further as it cools.
+- Excellent for burgers, sandwiches, crostini, and grilled meats.
+- This product is not shelf-stable and must remain refrigerated.
+- Do not assume all alcohol evaporates during cooking.
+
+ALLERGENS:
+- No major allergens in the base recipe, subject to ingredient verification.
+
+Verify bacon, apricot preserves, tomato paste, and vinegar labels for gluten-free compliance.`
+},
+
 ];
 
 
