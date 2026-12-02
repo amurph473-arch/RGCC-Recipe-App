@@ -3694,6 +3694,101 @@ ALLERGENS:
 - Eggs
 - Verify Reese's product labels for soy and additional allergens.`
 }
+,{
+  id: 1066,
+  name: "Corn Ricotta Filling",
+  category: "Pantry",
+  tags: ["GF", "EGG", "Dairy", "Filling"],
+
+  ingredients: `- 3 cups fresh sweet corn (approximately 5–6 ears, shaved)
+- 2 cups whole milk ricotta, drained if loose
+- 1/2 cup heavy cream
+- 3 whole eggs
+- 3/4 cup grated Parmesan
+- 1 small shallot, finely diced
+- 1 clove garlic, puréed
+- 1 Tbsp olive oil
+- 1 Tbsp butter
+- 1 tsp lemon zest
+- 1 Tbsp chives, thinly sliced
+- Kosher salt, to taste
+- Ground white pepper, to taste`,
+
+  instructions: `1. Heat butter and olive oil in a sauté pan over medium-low heat.
+
+2. Sweat shallot and garlic until softened and fragrant without developing color.
+
+3. Add fresh corn and cook for 2–3 minutes, just enough to remove the raw edge while maintaining texture.
+
+4. Remove from heat and allow the corn mixture to cool.
+
+5. In a mixing bowl, combine ricotta, heavy cream, eggs, and grated Parmesan. Mix until evenly incorporated.
+
+6. Fold in the cooled corn mixture, lemon zest, and sliced chives.
+
+7. Season generously with kosher salt and white pepper.
+
+8. Transfer to a clean container, cover, label, date, and refrigerate until ready to use.`,
+
+  notes: `Yield: Approximately 6–7 cups.
+
+CHEF'S NOTES:
+- Drain excess moisture from the ricotta before mixing.
+- Do not brown the shallots or garlic.
+- Maintain the natural sweetness and texture of the fresh corn.
+- Cool the corn mixture before incorporating it into the ricotta and eggs.
+- Ricotta requires generous seasoning.
+- Cook filling thoroughly to 160°F before service.
+- Store refrigerated at 41°F or below.
+
+Allergens: Contains dairy and eggs.
+Verify all ingredients for gluten-free compliance.`
+},
+{
+  id: 1067,
+  name: "Cranberry-Orange Coulis",
+  category: "Dessert",
+  tags: ["GF", "Dessert", "Sauce", "Coulis"],
+
+  ingredients: `- 1 lb cranberries, fresh or frozen
+- 3/4 cup granulated sugar
+- 1 1/2 cups orange juice
+- 1 cup water
+- 1 Tbsp orange zest
+- 1 Tbsp lemon juice
+- 1/4 tsp kosher salt
+- 2 Tbsp Grand Marnier (optional)`,
+
+  instructions: `1. Combine cranberries, granulated sugar, orange juice, water, orange zest, and kosher salt in a saucepan.
+
+2. Bring to a gentle simmer and cook for 12–15 minutes, until the cranberries burst and soften completely.
+
+3. Carefully transfer to a Vitamix and blend until completely smooth. Use caution when blending hot liquids.
+
+4. Pass through a fine-mesh chinois, pressing to extract as much coulis as possible.
+
+5. Stir in lemon juice and Grand Marnier, if using.
+
+6. Chill completely before adjusting consistency.
+
+7. Thin with additional orange juice or water as needed to achieve a smooth, squeeze-bottle consistency.
+
+8. Transfer to a clean container, cover, label, date, and refrigerate until service.`,
+
+  notes: `Yield: Approximately 1 quart.
+Portion Size: 3/4–1 fl oz per plate.
+Shelf Life: 5–7 days refrigerated at 41°F or below, subject to proper cooling and handling.
+
+CHEF'S NOTES:
+- Cranberries contain natural pectin and will thicken considerably as they cool.
+- Always adjust final consistency after chilling.
+- The finished coulis should be smooth, vibrant, and tart with balanced sweetness.
+- Strain thoroughly to prevent cranberry skins from clogging squeeze bottles.
+- Excellent accompaniment to eggnog cheesecake and other holiday desserts.
+- Contains alcohol if Grand Marnier is added.
+
+Verify all ingredients for gluten-free compliance.`
+},
 ];
 
 
